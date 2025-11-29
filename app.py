@@ -5,7 +5,7 @@ import pymysql
 from flask_cors import CORS
 
 app = Flask(__name__)
-CORS(app)  # <-- Add this line after initializing Flask
+CORS(app)  
 
 
 app = Flask(__name__)
@@ -14,7 +14,7 @@ print("🚀 Starting Flask App...")
 
 # Database Configuration
 DB_USER = "root"
-DB_PASSWORD = "123456"
+DB_PASSWORD = ""
 DB_HOST = "localhost"
 DB_NAME = "crud_db"
 
